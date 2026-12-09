@@ -12,19 +12,9 @@ En KI-agent er dermed en avansert KI-assistent som kan *utføre handlinger* i IT
   
     - hente informasjon fra andre systemer, f.eks internett eller en database
     - opprette og skrive innhold i en epost
-    - slå sammen to regneark for deg
-
+    - på egenhånd søke etter relevante utlysninger for forskningsprosjekter og gi en ukentlig rapport og forslag til søknad. 
 
 Kraftig verktøy som krever kompetanse
-------------------------------------------------------
+---------------------------------------
 
-Fordi KI-agenter kan utføre handlinger på egen hånd, krever de mer kompetanse og forsiktighet ved bruk enn en vanlig KI-chat.
-
-Ved UiO tilbys foreløpig ikke KI-agenter i samme omfang som KI-chat, nettopp fordi de er mer krevende å bruke, og feil bruk kan få alvorlige konsekvenser.
-
-På UiO er allikevel KI-agenter til en viss grad allerede i bruk. En type som brukes er såkalte kode-agenter. 
-De brukes av IT-ansatte og andre som driver med koding. Men de kan brukes til mye mer enn dette.
-De kan for eksempel lese filer i en utpekt mappe og utføre handlinger direkte på disse. 
-Framover vil slike funksjoner trolig bli vanligere, også i andre digitale verktøy vi bruker. 
-
-
+Agent-verktøy har vært mest utbredt blant IT-ansatte og andre som skriver kode, men fordi verktøyene egner seg til oppgaver langt utover koding, tas de i bruk av stadig flere. Det betyr at flere brukere ikke nødvendigvis har forståelse for de tekniske og sikkerhetsmessige risikoene ved å bruke slike verktøy. På UiO er det derfor et minstekrav at man må gjennomføre dette introduksjonskurset i KI, og ha satt seg inn i `UiOs retningslinjer for agentisk kunstig intelligens <https://www.uio.no/tjenester/ki/retningslinjer/agentisk.html>`_ for å få tilgang til agent-verktøyene. 
