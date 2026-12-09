@@ -28,6 +28,7 @@ jobs:
       - name: Build Sphinx documentation
         run: |
           make html
+          make html-en
           ls -l
         working-directory: ./
 
