@@ -1,8 +1,11 @@
 .project
 .pydevproject
 
+analysis/
+div-support-filer/
+
 # Sphinx build outputs
-#_build/
+_build/
 #_templates/
 
 # Python
