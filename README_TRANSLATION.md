@@ -89,9 +89,17 @@ make html-en
 Find outstanding work quickly:
 
 ```bash
-# files with untranslated or fuzzy entries
-grep -rl 'msgstr ""' source/locale/en/LC_MESSAGES/
-grep -rl 'fuzzy'      source/locale/en/LC_MESSAGES/
+# Untranslated strings (empty msgstr) — skips the header block automatically
+# because real untranslated entries have a non-empty msgid above them
+grep -rl '^msgstr ""$' source/locale/en/LC_MESSAGES/
+
+# REAL fuzzy entries — the metadata header of every .po file also contains
+# `#, fuzzy`, so we must exclude the line that is immediately followed by
+# the empty msgid "":
+grep -rn -A1 '^#, fuzzy$' source/locale/en/LC_MESSAGES/ | grep -v 'msgid ""' | cut -d: -f1 | sort -u
+
+# One-liner alternative using msgattrib (if gettext tools are installed):
+for f in source/locale/en/LC_MESSAGES/*.po; do msgattrib --fuzzy "$f" 2>/dev/null | grep -q '^msgid "[^"]'; done
 ```
 
 ---
