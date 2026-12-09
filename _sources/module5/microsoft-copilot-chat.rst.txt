@@ -30,8 +30,7 @@ Vær nøye med å ikke dele personsensitiv eller konfidensiell informasjon med M
 .. uio-info:: KI-produktene fra Microsoft 
 
    Alle Microsoft sine KI-produkter heter nå Microsoft Copilot, men ved UiO har vi kun aktivert chatte-funksjonen.
-   Ved UiO er Microsoft Copilot Chat ikke integrert direkte i de andre Microsoft-produktene.
-   Det betyr at den såkalte agent-funksjonen ikke er aktivert, og du ser derfor ikke Copilot-ikonet eller KI-funksjoner inne i for eksempel PowerPoint eller Word.
+   Ved UiO er Microsoft Copilot Chat også integrert direkte i Outlook, men ikke i de andre Microsoft produktene. Du kan se om Copilot Chat funksjonen er aktivert ved å se etter Copilot-ikonet. 
 
 
    .. figure:: ../images/ms-copilot.png
@@ -39,14 +38,16 @@ Vær nøye med å ikke dele personsensitiv eller konfidensiell informasjon med M
       :width: 10%
       :alt: MS Copilot ikon
 
-   Du kan likevel bruke Microsoft Copilot (Chat) til blant annet å:
+   Du kan bruke Microsoft Copilot (Chat) til blant annet å:
 
    - få hjelp til å lage en PowerPoint-presentasjon
    - laste opp en presentasjon og be Copilot lage illustrasjoner
    - få oppsummeringer eller andre typer analyser av innholdet
+   - få en oppsummering av de viktigste eposter i løpet av uka
+   - skrive en e-post for deg
 
    Det du ikke kan, er å be Copilot gjøre endringer direkte i en fil fra selve 
-   PowerPoint-, Word- eller andre Microsoft-applikasjoner (agent funksjonaliteten til Microsoft Copilot er ikke skrudd på hos UiO). 
+   PowerPoint-, Word- eller andre Microsoft-applikasjoner (agent funksjonaliteten til Microsoft Copilot er ikke skrudd på hos UiO i disse applikasjonene). 
    Slike endringer må du fortsatt gjøre selv i programmet, basert på forslagene du får fra Copilot (Chat).
 
 
